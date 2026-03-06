@@ -204,7 +204,7 @@ export default function LandingPage() {
             required: true,
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/researchers-looking-alternative-energy-souces_23-2149311462.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/researchers-looking-alternative-energy-souces_23-2149311462.jpg?_wi=1"
           imageAlt="Professional workspace"
           mediaAnimation="slide-up"
           mediaPosition="right"
@@ -214,7 +214,7 @@ export default function LandingPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/researchers-looking-alternative-energy-souces_23-2149311462.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/researchers-looking-alternative-energy-souces_23-2149311462.jpg?_wi=2"
           imageAlt="Professional workspace background"
           logoText="Poof Sites"
           copyrightText="© 2025 Poof Sites. Professional Web Design & Publishing Services."
